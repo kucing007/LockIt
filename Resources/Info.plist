@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleDisplayName</key>
+    <string>LockIt</string>
+    <key>CFBundleExecutable</key>
+    <string>LockItApp</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.fahri.LockIt</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>LockIt</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>2.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>2</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSFaceIDUsageDescription</key>
+    <string>LockIt uses biometric authentication to unlock your Mac's input and screen shield.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>LockIt optionally captures a local intruder snapshot on failed unlock or heavy tamper when enabled in Preferences.</string>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>LockIt monitors your selected paired Bluetooth accessory to auto-lock your Mac when you walk away.</string>
+    <key>NSUserNotificationsUsageDescription</key>
+    <string>LockIt notifies you when monitored AI agents finish, stall, or require attention.</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLName</key>
+            <string>com.fahri.LockIt.url</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>lockit</string>
+            </array>
+        </dict>
+    </array>
+</dict>
+</plist>
