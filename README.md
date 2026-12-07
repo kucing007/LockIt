@@ -97,7 +97,27 @@ Running autonomous AI coding agents, browser automation, or computer-use workflo
 
 ---
 
-## Quick Start (Build & Install from Source)
+## Download & Install
+
+### Option A — Download Pre-Built Release (Apple Silicon, macOS 14+)
+
+1. Download **`LockIt-2.1.0-macOS-arm64.dmg`** (or `.zip`) from the [Latest Release](https://github.com/kucing007/LockIt/releases/latest).
+2. Drag **`LockIt.app`** into **`/Applications`**.
+3. Because this open-source build is ad-hoc signed (not notarized with a paid Apple Developer ID), clear the macOS quarantine attribute once before opening:
+
+```bash
+xattr -cr /Applications/LockIt.app
+open -a LockIt
+```
+
+4. *(Optional)* Link the bundled `lockit` CLI & MCP server into your PATH:
+
+```bash
+mkdir -p ~/.local/bin
+ln -sf /Applications/LockIt.app/Contents/MacOS/lockit ~/.local/bin/lockit
+```
+
+### Option B — Build & Install from Source
 
 ```bash
 # 1. Clone the repository
